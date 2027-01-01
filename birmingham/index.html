@@ -529,12 +529,12 @@ header .links a{white-space:nowrap}
 <div class="hero">
 <div class="txt">
 <h1 id="h1">Breakdown recovery in Birmingham, 24 hours a day</h1>
-<p class="lead">Breakdown, accident and motorway recovery, plus car towing, across Birmingham and the West Midlands. Tell us where you are and we’ll give you a price and an arrival time.</p>
+<p class="lead">Breakdown, accident and motorway recovery, plus car towing, across Birmingham and the West Midlands.<span class="dk"> Tell us where you are and we’ll give you a price and an arrival time.</span></p>
 <div class="acts" id="acts">
 <a class="btn call" href="tel:+447392429947" data-t="call"><svg aria-hidden="true"><use href="#p"/></svg><span>Call now, open 24 hours<b class="num">+44 7392 429947</b></span></a>
 <a class="btn wa" href="https://wa.me/447392429947?text=Hi%2C%20I%20need%20recovery.%0APickup%20postcode%3A%20%0ADrop-off%20postcode%3A%20%0AVehicle%3A%20%0ADoes%20it%20roll%3A%20" data-t="wa"><svg aria-hidden="true"><use href="#m"/></svg>WhatsApp us your location</a>
 </div>
-<p class="rate"><b>5.0 ★★★★★</b> Google reviews of Birmingham Recovery &amp; Towing</p>
+<p class="rate"><b>5.0 ★★★★★</b> Google reviews<span class="dk"> of Birmingham Recovery &amp; Towing</span></p>
 </div>
 <img src="images/recovery-truck-birmingham-760.webp" srcset="images/recovery-truck-birmingham-760.webp 760w, images/recovery-truck-birmingham-1316.webp 1316w" sizes="(min-width:900px) 52vw, 100vw" width="1316" height="740" fetchpriority="high" alt="Our recovery truck carrying a yellow hatchback, strapped down on the flatbed">
 </div>
@@ -768,7 +768,14 @@ footer .brand{color:#fff;margin-bottom:14px}footer .mark rect{fill:#000}
 .bar.off{transform:translateY(110%);visibility:hidden}
 .legal{padding-bottom:calc(84px + env(safe-area-inset-bottom))}.bar .btn{min-height:54px;padding:6px 10px;font-size:16px;gap:8px}.bar .call b{font-size:25px}}
 #ck{background:#fff;color:#000;border-bottom:2px solid #000;padding:8px 14px;font-size:14px;line-height:1.35;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px}
-#ck div{display:flex;gap:8px}#ck button{min-height:40px;padding:4px 16px;border:2px solid #000;border-radius:6px;background:#fff;color:#000;font:700 14px Barlow,Arial,sans-serif;cursor:pointer}
+#ck i{font-style:normal}#ck div{display:flex;gap:8px}#ck button{min-height:40px;padding:4px 16px;border:2px solid #000;border-radius:6px;background:#fff;color:#000;font:700 14px Barlow,Arial,sans-serif;cursor:pointer}
+@media(max-width:599px){.dk,.ckl{display:none}.top{display:none}
+.hero{--x:410px}body:has(#ck) .hero{--x:462px}
+.hero .txt{padding:14px 20px 12px}.hero h1{font-size:clamp(27px,8.2vw,36px)}.hero .lead{font-size:16px;line-height:1.38;margin:7px 0 12px}
+.hero .acts{gap:8px}.hero .acts .btn{min-height:50px;padding-block:5px}.hero .rate{margin-top:8px}
+.hero img{display:block;width:auto;max-width:calc(100% - 40px);max-height:max(112px,calc(100svh - var(--x)));margin:0 auto;border:2px solid var(--k);border-radius:8px}
+.hero{padding-bottom:12px}
+#ck{flex-wrap:nowrap;justify-content:space-between;padding:5px 12px;font-size:14px;gap:8px}#ck button{min-height:38px;padding:3px 11px}#ck div{flex:none}}
 </style>
 <section class="last"><div class="in"><h2>Stuck now? We’re open.</h2>
 <div class="acts"><a class="btn call" href="tel:+447392429947" data-t="call"><svg aria-hidden="true"><use href="#p"/></svg><span>Call now, open 24 hours<b class="num">+44 7392 429947</b></span></a>
@@ -829,7 +836,7 @@ const mem = (k, v) => { try { return v === undefined ? localStorage.getItem(k) :
 const all = v => ({ ad_storage:v, ad_user_data:v, ad_personalization:v, analytics_storage:v });
 if (!mem('consent')) {
   const c = document.createElement('div'); c.id = 'ck'; c.setAttribute('role', 'region'); c.setAttribute('aria-label', 'Cookies');
-  c.innerHTML = '<span>Allow cookies so we can see which ads lead to calls? <a href="privacy.html">Details</a></span><div><button data-v="denied">No thanks</button><button data-v="granted">Allow</button></div>';
+  c.innerHTML = '<span>Allow ad cookies<i class="ckl"> so we can see which ads lead to calls</i>? <a href="privacy.html">Details</a></span><div><button data-v="denied">No thanks</button><button data-v="granted">Allow</button></div>';
   c.onclick = e => { const v = e.target.dataset.v; if (v) { mem('consent', v); gtag('consent', 'update', all(v)); c.remove(); } };
   document.querySelector('.top').before(c);
 }
