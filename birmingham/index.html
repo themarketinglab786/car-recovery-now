@@ -612,22 +612,41 @@ input[type=text]{width:100%;min-height:52px;border:2px solid var(--k);border-rad
 
 
 <style>
-.rev{background:var(--y)}
-.rev ul{list-style:none;display:grid;gap:26px;margin-top:30px}
-.rev li{border-top:4px solid var(--k);padding-top:14px}
-.rev blockquote{font:700 27px/1.15 var(--h)}
-.rev cite{font-style:normal;display:block;margin-top:10px;font-size:16px}
-.rev .all{margin-top:30px}.rev .all a{font-weight:700;display:inline-block;padding:10px 0}
-@media(min-width:800px){.rev ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}}
+.rev{background:#F1F3F4;--g:#1A73E8}.rev .in{text-align:center}
+.rev .sum{margin-top:10px;font-size:19px}.rev .sum a{color:#1967D2;font-weight:700;display:inline-block;padding:8px 2px}
+.rev .st{color:#FBBC04;font-size:24px;letter-spacing:2px;line-height:1;white-space:nowrap}
+.sl{position:relative;max-width:760px;margin:22px auto 0}
+.sl ul{list-style:none;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:1px solid #DADCE0;border-radius:12px;background:#fff;margin:0;padding:0}
+.sl ul::-webkit-scrollbar{display:none}
+.sl li{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:26px 24px 28px;text-align:left}
+.who{display:flex;gap:12px;align-items:center;margin-bottom:12px}.av{width:46px;height:46px;border-radius:50%;color:#fff;font-size:22px;font-weight:700;display:grid;place-items:center;flex:none}
+.who cite{font-style:normal;font-weight:700;font-size:18px;display:block;line-height:1.25}.who small{color:#5F6368;font-size:15px}
+.sl blockquote{margin-top:10px;font-size:18px;line-height:1.5;color:#202124}
+.sl .end{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}.sl .end b{font-size:46px;line-height:1}
+.ga{background:var(--g);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 26px;margin-top:8px}.ga:hover{background:#1558B0}
+.ar{width:48px;height:48px;border-radius:50%;border:1px solid #DADCE0;background:#fff;color:var(--g);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 4px rgba(60,64,67,.3)}.ar svg{width:24px;height:24px}.ar:disabled{color:#BDC1C6;cursor:default;box-shadow:none}
+.dots{display:flex;gap:8px;justify-content:center;height:48px;align-items:center}.dots i{width:9px;height:9px;border-radius:50%;background:#BDC1C6}.dots i.on{background:var(--g)}
+.rev .all{margin-top:12px;font-size:15px;color:#3C4043}
+@media(max-width:899px){.sl{padding-bottom:58px}.ar{position:absolute;bottom:0}#rp{left:0}#rn{right:0}.dots{margin-top:-48px;pointer-events:none}}
+@media(min-width:900px){.ar{position:absolute;top:50%;margin-top:-24px;z-index:1}#rp{left:-72px}#rn{right:-72px}.sl li{padding:32px 36px}.sl blockquote{font-size:20px}}
+.find .in{display:grid;gap:22px}.find p{margin:8px 0 14px}.map{position:relative;height:340px;border:2px solid var(--k);border-radius:8px;overflow:hidden;background:#E8EAED;display:grid;place-items:center;text-align:center;padding:20px}.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(min-width:900px){.find .in{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center}.map{height:400px}}
 </style>
 <section class="rev" id="reviews"><div class="in">
-<h2>What drivers said on Google</h2>
-<ul>
-<li><blockquote>“Service was quick and efficient, driver arrived within 20 minutes!!”</blockquote><cite>Pethro Da Kidd, December 2026</cite></li>
-<li><blockquote>“they came out within 30 mins and get us recovered”</blockquote><cite>Nicola Turner, after a blowout on a country lane</cite></li>
-<li><blockquote>“Really professional and helpful service, and the price was very reasonable too.”</blockquote><cite>Mora Rodriguez Kesselman</cite></li>
+<h2>Google reviews</h2>
+<p class="sum"><b>5.0</b> <span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span> <a href="https://www.google.com/maps?cid=3806191382381464946" target="_blank" rel="noopener">95 reviews</a></p>
+<div class="sl"><button type="button" class="ar" id="rp" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<ul id="rl" tabindex="0" aria-label="Google reviews, scroll sideways">
+<li><div class="who"><span class="av" style="background:#1A73E8" aria-hidden="true">P</span><div><cite>Pethro Da Kidd</cite><small>Google review</small></div></div><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Service was quick and efficient, driver arrived within 20 minutes!! Really nice guy Unbelievable! This the one guys, I might actually look forward to my next breakdown 😂…thanks again!!</blockquote></li>
+<li><div class="who"><span class="av" style="background:#188038" aria-hidden="true">N</span><div><cite>Nicola Turner</cite><small>Google review</small></div></div><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Excellent recovery service. Had a blowout after hitting a pothole on a country lane, they came out within 30 mins and get us recovered. Professional and friendly service.</blockquote></li>
+<li><div class="who"><span class="av" style="background:#A142F4" aria-hidden="true">A</span><div><cite>admir cela</cite><small>Google review</small></div></div><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Excellent service, and most importantly, they were punctual and reliable. We transported the load I needed safely and without any issues. Highly recommended!</blockquote></li>
+<li><div class="who"><span class="av" style="background:#C5221F" aria-hidden="true">R</span><div><cite>Roger Owusu Ansah</cite><small>Google review</small></div></div><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Very good people, very efficient and patient, and will use this company's service next time</blockquote></li>
+<li><div class="who"><span class="av" style="background:#E37400" aria-hidden="true">J</span><div><cite>jordan cunliffe</cite><small>Google review</small></div></div><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Really good service. Quick recovery. Would recommend</blockquote></li>
+<li class="end"><b>5.0</b><span class="st" role="img" aria-label="5 out of 5 stars">★★★★★</span><p>95 reviews on Google</p><a class="ga" href="https://www.google.com/maps?cid=3806191382381464946" target="_blank" rel="noopener">Read all reviews</a></li>
 </ul>
-<p class="all">Rated 5.0 from 95 reviews, as of January 2027. Arrival times depend on traffic and distance. <a href="https://www.google.com/maps?cid=3806191382381464946" target="_blank" rel="noopener">Read all the reviews on Google</a></p>
+<button type="button" class="ar" id="rn" aria-label="Next review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<div class="dots" id="rd" aria-hidden="true"></div>
+<p class="all">Rating as of January 2027. Arrival times depend on traffic and distance.</p>
 </div></section>
 
 <style>
@@ -692,6 +711,13 @@ input[type=text]{width:100%;min-height:52px;border:2px solid var(--k);border-rad
 <div class="more"><p>Can’t see your area? Call and ask.</p><a class="btn call" href="tel:+447392429947" data-t="call"><svg aria-hidden="true"><use href="#p"/></svg><span><b class="num">+44 7392 429947</b></span></a></div>
 </div></section>
 
+<section class="find" id="location"><div class="in"><div><h2>Where to find us</h2>
+<p><b>Birmingham Recovery &amp; Towing</b><br>Apartment 309, 2 Masshouse Plaza, Birmingham B5 5JE</p>
+<p>We come to you, so there's no need to visit.</p>
+<a href="https://www.google.com/maps?cid=3806191382381464946" target="_blank" rel="noopener" style="font-weight:700;display:inline-block;padding:10px 0">Open in Google Maps</a></div>
+<div class="map"><span>2 Masshouse Plaza, Birmingham B5 5JE</span><iframe title="Map showing Birmingham Recovery &amp; Towing, Masshouse Plaza, Birmingham" src="https://www.google.com/maps?cid=3806191382381464946&amp;hl=en&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+
 <style>
 .faq .in{max-width:860px}
 details{border-top:2px solid var(--k)}details:last-of-type{border-bottom:2px solid var(--k)}
@@ -727,14 +753,15 @@ footer .brand{color:#fff;margin-bottom:14px}footer .mark rect{fill:#000}
 .fc li{display:flex;gap:12px;align-items:center;padding:7px 0}.fc li a{padding:0}.fc li svg{width:36px;height:36px;padding:9px;background:var(--y);border-radius:50%;fill:#000;flex:none}
 .fc .num{font:700 27px/1.1 var(--h);color:#fff}
 .legal{background:#000;font-size:14px}.legal .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:14px}.legal a{display:inline-block;padding:5px 0}
-.ml{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;padding:6px 0;min-height:40px;cursor:pointer;text-align:left}.ml:hover{color:var(--y)}
+.legal .in{align-items:center}.legal .by{border:0;padding:0;margin:0;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.ml{background:none;border:0;padding:0;width:40px;height:40px;display:grid;place-items:center;cursor:pointer}.ml:hover{opacity:.8}
 .by{border-top:1px solid #333;font-size:15px}
 @media(min-width:900px){footer .cols{grid-template-columns:1.35fr .8fr 1.15fr 1.3fr;gap:44px}.fb,.fc{grid-column:auto}}
+@media(max-width:359px){.bar .call b{font-size:20px!important}.bar{grid-template-columns:minmax(0,1fr) 96px!important}}
 .bar{display:none}
 @media(max-width:899px){.by .in{padding-bottom:110px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:8px;position:fixed;inset:auto 0 0;z-index:5;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--y);border-top:3px solid var(--k);transition:transform .2s}
 .bar.off{transform:translateY(110%);visibility:hidden}
-.bar .btn{min-height:54px;padding:6px 10px;font-size:16px;gap:8px}.bar .call b{font-size:25px}}
+.legal{padding-bottom:calc(84px + env(safe-area-inset-bottom))}.bar .btn{min-height:54px;padding:6px 10px;font-size:16px;gap:8px}.bar .call b{font-size:25px}}
 #ck{background:#fff;color:#000;border-bottom:2px solid #000;padding:8px 14px;font-size:14px;line-height:1.35;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px}
 #ck div{display:flex;gap:8px}#ck button{min-height:40px;padding:4px 16px;border:2px solid #000;border-radius:6px;background:#fff;color:#000;font:700 14px Barlow,Arial,sans-serif;cursor:pointer}
 </style>
@@ -749,8 +776,7 @@ footer .brand{color:#fff;margin-bottom:14px}footer .mark rect{fill:#000}
 <div><h3>Services</h3><ul><li><a href="#services">Breakdown recovery</a></li><li><a href="#services">Towing</a></li><li><a href="#services">Accident recovery</a></li><li><a href="#motorways">Motorway recovery</a></li><li><a href="#services">Roadside assistance</a></li><li><a href="#services">Jump start</a></li><li><a href="#services">Fuel help</a></li><li><a href="#services">Vehicle transport</a></li></ul></div>
 <div class="fc"><h3>Contact</h3><ul><li><svg aria-hidden="true"><use href="#p"/></svg><a class="num" href="tel:+447392429947" data-t="call">+44 7392 429947</a></li><li><svg aria-hidden="true"><use href="#m"/></svg><a href="https://wa.me/447392429947?text=Hi%2C%20I%20need%20recovery.%0APickup%20postcode%3A%20%0ADrop-off%20postcode%3A%20%0AVehicle%3A%20%0ADoes%20it%20roll%3A%20" data-t="wa">WhatsApp us</a></li><li><svg aria-hidden="true"><use href="#l"/></svg><span>Apartment 309, 2 Masshouse Plaza, Birmingham B5 5JE</span></li><li><svg aria-hidden="true"><use href="#c"/></svg><span>Open 24 hours, every day</span></li></ul></div>
 </div>
-<div class="legal"><div class="in"><span>© 2027 Birmingham Breakdown Recovery</span><span>Service by Birmingham Recovery &amp; Towing Ltd, registered in England and Wales no. 17543356</span></div></div>
-<div class="legal by"><div class="in"><span>Designed and developed by <a href="https://www.themarketinglabdigital.com/" target="_blank" rel="nofollow noopener" style="color:#fff;font-weight:700">The Marketing Lab</a></span><button type="button" class="ml" data-u="https://wa.me/923089752901?text=Hi%2C%20I%20saw%20your%20work%20on%20the%20Birmingham%20recovery%20website%20and%20I%27d%20like%20a%20website.">Want a website like this? WhatsApp The Marketing Lab</button></div></div></footer>
+<div class="legal"><div class="in"><span>© 2027 Birmingham Breakdown Recovery</span><span class="by">Designed by <a href="https://www.themarketinglabdigital.com/" target="_blank" rel="nofollow noopener" style="color:#fff;font-weight:700">The Marketing Lab</a><button type="button" class="ml" data-u="https://wa.me/923089752901?text=Hi%2C%20I%20saw%20your%20work%20on%20the%20Birmingham%20recovery%20website%20and%20I%27d%20like%20a%20website." aria-label="WhatsApp The Marketing Lab" title="WhatsApp The Marketing Lab"><svg style="width:20px;height:20px;fill:#25D366;color:#25D366;display:block" aria-hidden="true"><use href="#m"/></svg></button></span></div></div></footer>
 <div class="bar" id="bar">
 <a class="btn call" href="tel:+447392429947" data-t="call"><svg aria-hidden="true"><use href="#p"/></svg><span>Call now<b class="num">+44 7392 429947</b></span></a>
 <a class="btn wa" href="https://wa.me/447392429947?text=Hi%2C%20I%20need%20recovery.%0APickup%20postcode%3A%20%0ADrop-off%20postcode%3A%20%0AVehicle%3A%20%0ADoes%20it%20roll%3A%20" data-t="wa" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#m"/></svg>Chat</a>
@@ -806,6 +832,10 @@ if (!mem('consent')) {
 /* ---- WhatsApp message builder ---- */
 const F = ['from', 'to', 'car']; let pin = '';
 try { F.forEach(i => $(i).value = sessionStorage.getItem(i) || ''); } catch {}
+(()=>{const l=$('rl'),n=l.children.length,d=$('rd'),p=$('rp'),x=$('rn');d.innerHTML='<i></i>'.repeat(n);
+const at=()=>Math.round(l.scrollLeft/l.clientWidth),u=()=>{const i=at();[...d.children].forEach((e,j)=>e.classList.toggle('on',i===j));p.disabled=i<1;x.disabled=i>=n-1},
+go=k=>l.scrollTo({left:(at()+k)*l.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+p.onclick=()=>go(-1);x.onclick=()=>go(1);l.addEventListener('scroll',u,{passive:true});u()})();
 F.forEach(i => $(i).addEventListener('input', () => { try { sessionStorage.setItem(i, $(i).value); } catch {} }));
 $('loc').onclick = () => {
   const s = $('ls'), no = () => s.textContent = 'We couldn’t get your location. Type a postcode or road name instead.';
